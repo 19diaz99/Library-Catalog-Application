@@ -179,5 +179,4 @@ README.md
 
 **This project was developed for educational purposes as part of the CS 1103 Programming 2 coursework at the University of the People.
 
-**Technical Notes: Running Java JDK 25.0.2 LTS JRE within the Eclipse IDE [Version: 2026-03 (4.39.0), Build ID: 20260305-0817].
-Also, compiler compliance level is set to Java 17 syntax. Workspace encoding is UTF-8 by default.
+**Technical Notes: Running Java JDK 25.0.2 LTS JRE within the Eclipse IDE [Version: 2026-03 (4.39.0), Build ID: 20260305-0817]. Also, compiler compliance level is set to Java 17 syntax. Workspace encoding is UTF-8 by default.
